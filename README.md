@@ -103,6 +103,10 @@ CLAP format: clap-juce-extensions (MIT). Full licence texts come with the downlo
 VST is a registered trademark of Steinberg Media Technologies GmbH. Ableton and Live are trademarks of Ableton AG. Mac and macOS are trademarks of Apple Inc.
 LAIA FQ-1 is not affiliated with these companies.
 
+## Contact
+
+Questions or problems: [contato@laiaaudiolab.com](mailto:contato@laiaaudiolab.com)
+
 ---
 
 # LAIA FQ-1 — Português
@@ -208,3 +212,7 @@ Formato CLAP: clap-juce-extensions (MIT). As licenças completas acompanham o do
 
 VST é marca registrada da Steinberg Media Technologies GmbH. Ableton e Live são marcas da Ableton AG. Mac e macOS são marcas da Apple Inc.
 O LAIA FQ-1 não é afiliado a essas empresas.
+
+## Contato
+
+Dúvidas ou problemas: [contato@laiaaudiolab.com](mailto:contato@laiaaudiolab.com)
