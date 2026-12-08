@@ -29,9 +29,9 @@ harmonic you choose of the note that is sounding, and travels with the melody.
 ## Requirements
 
 - **Windows**: Windows 10 (version 1607 or newer) or Windows 11, 64-bit
-- **Mac**: macOS 10.13 (High Sierra) or newer, Apple Silicon (M1, M2, M3, M4…) or Intel; VST3 format
+- **Mac**: macOS 10.13 (High Sierra) or newer, Apple Silicon (M1, M2, M3, M4…) or Intel; VST3 and CLAP formats
 - Ableton Live 11 or 12, or any host that loads VST3 plug-ins
-- CLAP version included in the Windows installer, for Bitwig, Reaper and others
+- CLAP version included (on Windows, in the installer; on Mac, in the ZIP), for Bitwig, Reaper and others
 - On Mac, Logic Pro and GarageBand do not load VST3 (Audio Unit only)
 
 ## Download — version 1.0.0
@@ -40,7 +40,7 @@ harmonic you choose of the note that is sounding, and travels with the melody.
 |---|---|---|
 | **LAIA-FQ-1-Setup-1.0.0.exe** | Installer: the easiest way. Installs the VST3, the CLAP (optional) and the manual. | 6.2 MB |
 | **LAIA-FQ-1-1.0.0-Windows.zip** | Manual install: the plug-in folder, the PDF manual and the "How to install in Ableton" guide. | 6.0 MB |
-| **LAIA-FQ-1-1.0.0-macOS.zip** | Mac: the VST3 plug-in (Apple Silicon and Intel), the PDF manual and the "How to install on Mac" guide. | 9.0 MB |
+| **LAIA-FQ-1-1.0.0-macOS.zip** | Mac: the VST3 and CLAP plug-ins (Apple Silicon and Intel), the PDF manual and the "How to install on Mac" guide. | 14.7 MB |
 
 **[Download from the Releases page](https://github.com/diogohcoura/LAIA-FQ-1-download/releases/latest)** (the PDF manuals are there too).
 
@@ -61,9 +61,10 @@ Prefer the ZIP? Follow the "HOW TO INSTALL IN ABLETON.txt" file inside it.
 
 **On Mac**
 1. Quit Ableton Live and open `LAIA-FQ-1-1.0.0-macOS.zip`.
-2. Copy `LAIA FQ-1.vst3` to `~/Library/Audio/Plug-Ins/VST3` (in Finder: Go → Go to Folder…).
+2. Copy `LAIA FQ-1.vst3` to `~/Library/Audio/Plug-Ins/VST3` (in Finder: Go → Go to Folder…). For Reaper or Bitwig, also copy `LAIA FQ-1.clap` to `~/Library/Audio/Plug-Ins/CLAP`.
 3. The plug-in is not signed by Apple yet, so macOS blocks it. To unblock it, open Terminal and paste:
    `xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/VST3/"LAIA FQ-1.vst3"`
+   (for the CLAP, the same line ending in `CLAP/"LAIA FQ-1.clap"`)
 4. In Live: **Live → Settings… → Plug-Ins**, turn on **Use VST3 Plug-In System Folders** and click **Rescan**.
 
 The full steps are in the "HOW TO INSTALL ON MAC.txt" file inside the ZIP.
@@ -90,7 +91,7 @@ The code shown must match:
 |---|---|
 | LAIA-FQ-1-Setup-1.0.0.exe | `a7cfcb9b94759984f9b54dc48bcada5328420550a4063ec743d884f6f994512a` |
 | LAIA-FQ-1-1.0.0-Windows.zip | `4f5ee33979ccc7203ad1669886de8e42a4f31ea597ce0e77e51da6aae88d0e65` |
-| LAIA-FQ-1-1.0.0-macOS.zip | `8f1ac90c9b0e6a1ae1c4c10f414cde2fefa02a1d2603897229e12cbf39ebf285` |
+| LAIA-FQ-1-1.0.0-macOS.zip | `701e2d3465bd6d2774826800e876f56bbe91e6b0f8bba1ce9e9a934f32ace934` |
 
 ## Licence and credits
 
@@ -133,9 +134,9 @@ harmônico que você escolher da nota que está soando, e anda junto com a melod
 ## Requisitos
 
 - **Windows**: Windows 10 (versão 1607 ou mais nova) ou Windows 11, 64 bits
-- **Mac**: macOS 10.13 (High Sierra) ou mais novo, Apple Silicon (M1, M2, M3, M4…) ou Intel; formato VST3
+- **Mac**: macOS 10.13 (High Sierra) ou mais novo, Apple Silicon (M1, M2, M3, M4…) ou Intel; formatos VST3 e CLAP
 - Ableton Live 11 ou 12, ou qualquer programa que carregue plugins VST3
-- Versão CLAP incluída no instalador do Windows, para Bitwig, Reaper e outros
+- Versão CLAP incluída (no Windows, no instalador; no Mac, no ZIP), para Bitwig, Reaper e outros
 - No Mac, Logic Pro e GarageBand não carregam VST3 (só Audio Unit)
 - Interface do plugin em inglês (manual em português e em inglês)
 
@@ -145,7 +146,7 @@ harmônico que você escolher da nota que está soando, e anda junto com a melod
 |---|---|---|
 | **LAIA-FQ-1-Setup-1.0.0.exe** | Instalador: o jeito mais fácil. Instala o VST3, o CLAP (opcional) e o manual. | 6,2 MB |
 | **LAIA-FQ-1-1.0.0-Windows.zip** | Instalação manual: a pasta do plugin, o manual em PDF e o guia "Como instalar no Ableton". | 6,0 MB |
-| **LAIA-FQ-1-1.0.0-macOS.zip** | Mac: o plugin VST3 (Apple Silicon e Intel), o manual em PDF e o guia "Como instalar no Mac". | 9,0 MB |
+| **LAIA-FQ-1-1.0.0-macOS.zip** | Mac: o plugin VST3 e o CLAP (Apple Silicon e Intel), o manual em PDF e o guia "Como instalar no Mac". | 14,7 MB |
 
 **[Baixar na página de Releases](https://github.com/diogohcoura/LAIA-FQ-1-download/releases/latest)** (os manuais em PDF também estão lá).
 
@@ -166,9 +167,10 @@ Preferiu o ZIP? Siga o arquivo "COMO INSTALAR NO ABLETON.txt" que vem dentro del
 
 **No Mac**
 1. Feche o Ableton Live e abra o `LAIA-FQ-1-1.0.0-macOS.zip`.
-2. Copie `LAIA FQ-1.vst3` para a pasta `~/Library/Audio/Plug-Ins/VST3` (no Finder: Ir → Ir para a Pasta…).
+2. Copie `LAIA FQ-1.vst3` para a pasta `~/Library/Audio/Plug-Ins/VST3` (no Finder: Ir → Ir para a Pasta…). Para Reaper ou Bitwig, copie também `LAIA FQ-1.clap` para `~/Library/Audio/Plug-Ins/CLAP`.
 3. O plugin ainda não tem assinatura da Apple, então o macOS o bloqueia. Para liberar, abra o Terminal e cole:
    `xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/VST3/"LAIA FQ-1.vst3"`
+   (para o CLAP, a mesma linha com `CLAP/"LAIA FQ-1.clap"` no final)
 4. No Live: **Live → Settings… → Plug-Ins**, ligue **Use VST3 Plug-In System Folders** e clique em **Rescan**.
 
 O passo a passo completo está no arquivo "COMO INSTALAR NO MAC.txt", dentro do ZIP.
@@ -195,7 +197,7 @@ O código mostrado deve ser igual a este:
 |---|---|
 | LAIA-FQ-1-Setup-1.0.0.exe | `a7cfcb9b94759984f9b54dc48bcada5328420550a4063ec743d884f6f994512a` |
 | LAIA-FQ-1-1.0.0-Windows.zip | `4f5ee33979ccc7203ad1669886de8e42a4f31ea597ce0e77e51da6aae88d0e65` |
-| LAIA-FQ-1-1.0.0-macOS.zip | `8f1ac90c9b0e6a1ae1c4c10f414cde2fefa02a1d2603897229e12cbf39ebf285` |
+| LAIA-FQ-1-1.0.0-macOS.zip | `701e2d3465bd6d2774826800e876f56bbe91e6b0f8bba1ce9e9a934f32ace934` |
 
 ## Licença e créditos
 
